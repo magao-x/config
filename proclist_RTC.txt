@@ -45,6 +45,8 @@ rtc_icc_indi   sshDigger
 rtc_aoc_indi   sshDigger
 ttmpupil       pi335Ctrl
 sysMonRTC      sysMonitor
+upsMonRTC      upsMonitor
+
 hopsds modalPSDs
 aol1_modevalWFS_cbuff streamCircBuff
 
