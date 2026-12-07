@@ -523,3 +523,26 @@ value = "On"
 actions = [
     { type = "play", file = "noonoo.mp3" },
 ]
+
+[[react]]
+indi_id = "upsMonAOC.power_event.event"
+
+[[react.transition]]
+value = "on_battery"
+actions = [{ type = "speak", text = "ey oh see, you pee us is on battery" }]
+
+[[react.transition]]
+value = "ac_restored"
+actions = [{ type = "speak", text = "ey oh see, you pee us A-C power restored" }]
+
+[[react]]
+indi_id = "upsMonRTC.power_event.event"
+
+[[react.transition]]
+value = "on_battery"
+actions = [{ type = "speak", text = "R. tee see, you pee us is on battery" }]
+
+[[react.transition]]
+value = "ac_restored"
+actions = [{ type = "speak", text =  "R. tee see, you pee us A-C power restored"  }]
+
