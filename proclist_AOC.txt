@@ -37,7 +37,10 @@ mzmqClientAOC_RTCcamwfs mzmqClient
 mzmqClientAOC_RTC_calib mzmqClient
 mzmqServerAOC     mzmqServer
 mzmqServerAOCcamwfs mzmqServer
+
 sysMonAOC         sysMonitor
+upsMonAOC         upsMonitor
+
 observers         observerCtrl
 #purepyindi_example purepyindi_example
 maggieo_x           audibleAlerts 
