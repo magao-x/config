@@ -86,8 +86,8 @@ dm01disp04-sw streamWriter
 
 aol0_tweeterOffload-sw streamWriter
 
-rtc_acc000_indi sshDigger 
-#acc000 accelSim
+#rtc_acc000_indi sshDigger 
+acc000 accelSim
 acc000-cbuff streamCircBuff
 acc000-psds  modalPSDs
 acc000-sw streamWriter
