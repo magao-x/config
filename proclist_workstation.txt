@@ -2,3 +2,4 @@
 #process-ID    Executable
 workstation_aoc_indi          sshDigger
 workstation_aoc_milkzmq       sshDigger
+workstation_aoc_rtimvclient   sshDigger
