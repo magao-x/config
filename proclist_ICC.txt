@@ -125,8 +125,6 @@ dm02disp04-sw streamWriter
 dm02disp08-sw streamWriter
 dm02disp09-sw streamWriter
 
-dbIngestICC        dbIngest
-
 lowfs-refsub-avg shmimIntegrator
 
 # acc001 is not in use.
