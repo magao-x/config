@@ -125,7 +125,6 @@ dm02disp04-sw streamWriter
 dm02disp08-sw streamWriter
 dm02disp09-sw streamWriter
 
-
 lowfs-refsub-avg shmimIntegrator
 
 # acc001 is not in use.
@@ -137,7 +136,6 @@ fpmalign fpmCtrl
 pupilCorAlign pupilCorAlign
 
 hwpsequence hwpSequencer
-lopredctrl loPredCtrl
 
 elliptecqwp elliptecLowLevel
 stageqwprot1 elliptecCtrl

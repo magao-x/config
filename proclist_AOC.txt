@@ -43,7 +43,7 @@ upsMonAOC         upsMonitor
 
 observers         observerCtrl
 #purepyindi_example purepyindi_example
-maggieo_x           audibleAlerts 
+maggieo_x           audibleAlerts
 labrules           stateRuleEngine
 
 instgraph       xInstGraph
